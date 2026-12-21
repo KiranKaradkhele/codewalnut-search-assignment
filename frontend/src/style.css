@@ -1,0 +1,6 @@
+body { background: #f5f7fb; color: #172033; }
+.eyebrow { color: #5267d9; letter-spacing: .14em; font-size: .72rem; font-weight: 700; }
+.card { border-radius: 16px; }
+.form-control, .form-select { min-height: 44px; }
+.table thead th { color: #697386; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+.empty-state { background: #fafbfe; border-radius: 12px; }
